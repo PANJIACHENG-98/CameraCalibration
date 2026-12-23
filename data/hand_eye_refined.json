@@ -1,0 +1,360 @@
+{
+  "calibration": "eye_in_hand",
+  "camera_serial": "262422076146",
+  "image_size": [
+    1280,
+    720
+  ],
+  "board": {
+    "cols": 11,
+    "rows": 8,
+    "square_mm": 20.0
+  },
+  "method": "horaud",
+  "translation_unit": "m",
+  "T_head_camera": [
+    [
+      -0.009704655670611765,
+      0.0070099556548566585,
+      0.9999283375222605,
+      0.09747095666839715
+    ],
+    [
+      -0.014467223199371807,
+      0.9998697803223063,
+      -0.007149954623814492,
+      -0.035479858330016045
+    ],
+    [
+      -0.9998482480412787,
+      -0.014535574289995946,
+      -0.0096019773404017,
+      0.029247281681458848
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_head_camera_xyzrpy": {
+    "x_m": 0.09747095666839715,
+    "y_m": -0.035479858330016045,
+    "z_m": 0.029247281681458848,
+    "roll_rad": -2.1545764797506743,
+    "pitch_rad": 1.5533747426541764,
+    "yaw_rad": -2.161657031292132
+  },
+  "T_head_camera_rpy_deg": {
+    "roll_deg": -123.44813892786772,
+    "pitch_deg": 89.00181675630469,
+    "yaw_deg": -123.85382464781809
+  },
+  "T_camera_head": [
+    [
+      -0.009704655670611765,
+      -0.014467223199371807,
+      -0.9998482480412787,
+      0.02967547039198589
+    ],
+    [
+      0.0070099556548566585,
+      0.9998697803223063,
+      -0.014535574289995946,
+      0.03521709710607906
+    ],
+    [
+      0.9999283375222605,
+      -0.007149954623814492,
+      -0.0096019773404017,
+      -0.09743681929927993
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_board": [
+    [
+      -0.04066540018338194,
+      -0.01495429881993815,
+      0.9990609061387246,
+      0.7551579703617151
+    ],
+    [
+      0.9987330835276603,
+      -0.0302699700181131,
+      0.04019896494232095,
+      -0.037252734118822635
+    ],
+    [
+      0.02964039634108845,
+      0.9994298864162041,
+      0.016166293416756572,
+      0.1003506895119024
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "head_rotation_singular_values": [
+    0.48986006719440833,
+    0.4669436117684368,
+    0.15109231301807366
+  ],
+  "board_translation_rms_mm": 1.1700317598215888,
+  "board_rotation_rms_deg": 0.617609645583961,
+  "per_image": [
+    {
+      "image": "images/rgb_000001.png",
+      "pnp_rms_px": 0.16678322851657867,
+      "board_translation_error_mm": 0.5761851846949121,
+      "board_rotation_error_deg": 0.2754374242664734,
+      "joint_reprojection_rms_px": 0.523531833480284
+    },
+    {
+      "image": "images/rgb_000002.png",
+      "pnp_rms_px": 0.19336314499378204,
+      "board_translation_error_mm": 0.690546417513784,
+      "board_rotation_error_deg": 0.8559396557255857,
+      "joint_reprojection_rms_px": 0.6605342882120833
+    },
+    {
+      "image": "images/rgb_000003.png",
+      "pnp_rms_px": 0.21929408609867096,
+      "board_translation_error_mm": 0.13699849627426242,
+      "board_rotation_error_deg": 0.5205087108967082,
+      "joint_reprojection_rms_px": 0.41158758514814114
+    },
+    {
+      "image": "images/rgb_000004.png",
+      "pnp_rms_px": 0.3253876268863678,
+      "board_translation_error_mm": 0.5770497059390755,
+      "board_rotation_error_deg": 0.3520541769464239,
+      "joint_reprojection_rms_px": 0.5264479821349499
+    },
+    {
+      "image": "images/rgb_000005.png",
+      "pnp_rms_px": 0.8374099135398865,
+      "board_translation_error_mm": 3.1070857459247203,
+      "board_rotation_error_deg": 1.246340577758471,
+      "joint_reprojection_rms_px": 1.0135727972332182
+    },
+    {
+      "image": "images/rgb_000006.png",
+      "pnp_rms_px": 0.44448670744895935,
+      "board_translation_error_mm": 1.1513376535875484,
+      "board_rotation_error_deg": 0.8828798224771757,
+      "joint_reprojection_rms_px": 0.6820055543296778
+    },
+    {
+      "image": "images/rgb_000007.png",
+      "pnp_rms_px": 0.5432068705558777,
+      "board_translation_error_mm": 0.5241997609169019,
+      "board_rotation_error_deg": 0.8013400008441545,
+      "joint_reprojection_rms_px": 0.7329167186486171
+    },
+    {
+      "image": "images/rgb_000008.png",
+      "pnp_rms_px": 0.4473133981227875,
+      "board_translation_error_mm": 2.6675759786839954,
+      "board_rotation_error_deg": 0.6320306473168656,
+      "joint_reprojection_rms_px": 0.665945932190714
+    },
+    {
+      "image": "images/rgb_000009.png",
+      "pnp_rms_px": 0.2543557286262512,
+      "board_translation_error_mm": 1.3744711404832266,
+      "board_rotation_error_deg": 0.23901837554656233,
+      "joint_reprojection_rms_px": 0.4588583353847625
+    },
+    {
+      "image": "images/rgb_000010.png",
+      "pnp_rms_px": 0.2535259425640106,
+      "board_translation_error_mm": 0.829850343842435,
+      "board_rotation_error_deg": 0.10156796362890622,
+      "joint_reprojection_rms_px": 0.49260110615524977
+    },
+    {
+      "image": "images/rgb_000011.png",
+      "pnp_rms_px": 0.3779296278953552,
+      "board_translation_error_mm": 0.8690093200869897,
+      "board_rotation_error_deg": 0.7557723563866411,
+      "joint_reprojection_rms_px": 0.512869633666768
+    },
+    {
+      "image": "images/rgb_000012.png",
+      "pnp_rms_px": 0.32586947083473206,
+      "board_translation_error_mm": 1.3637372120255025,
+      "board_rotation_error_deg": 0.8449572084316699,
+      "joint_reprojection_rms_px": 0.654108122914536
+    },
+    {
+      "image": "images/rgb_000013.png",
+      "pnp_rms_px": 0.20493948459625244,
+      "board_translation_error_mm": 0.4903658579472601,
+      "board_rotation_error_deg": 0.8013926285526295,
+      "joint_reprojection_rms_px": 0.5169708217743552
+    },
+    {
+      "image": "images/rgb_000014.png",
+      "pnp_rms_px": 0.227737158536911,
+      "board_translation_error_mm": 0.5051136663563124,
+      "board_rotation_error_deg": 1.03252141749418,
+      "joint_reprojection_rms_px": 0.3194121463176033
+    },
+    {
+      "image": "images/rgb_000015.png",
+      "pnp_rms_px": 0.24089954793453217,
+      "board_translation_error_mm": 0.7454943052030191,
+      "board_rotation_error_deg": 0.5483739320503823,
+      "joint_reprojection_rms_px": 0.8930846194600087
+    },
+    {
+      "image": "images/rgb_000016.png",
+      "pnp_rms_px": 0.19097428023815155,
+      "board_translation_error_mm": 0.28622309967717596,
+      "board_rotation_error_deg": 0.23351264706924335,
+      "joint_reprojection_rms_px": 0.617191068675445
+    },
+    {
+      "image": "images/rgb_000017.png",
+      "pnp_rms_px": 0.1577538251876831,
+      "board_translation_error_mm": 0.7915557290208074,
+      "board_rotation_error_deg": 0.22499996824836813,
+      "joint_reprojection_rms_px": 0.45454012918079256
+    },
+    {
+      "image": "images/rgb_000018.png",
+      "pnp_rms_px": 0.182301327586174,
+      "board_translation_error_mm": 1.5726415534150804,
+      "board_rotation_error_deg": 0.1673744032738386,
+      "joint_reprojection_rms_px": 0.9629871624479404
+    },
+    {
+      "image": "images/rgb_000019.png",
+      "pnp_rms_px": 0.134177565574646,
+      "board_translation_error_mm": 1.0883069315644085,
+      "board_rotation_error_deg": 0.1940280391372685,
+      "joint_reprojection_rms_px": 0.48555051115013226
+    },
+    {
+      "image": "images/rgb_000020.png",
+      "pnp_rms_px": 0.1748196929693222,
+      "board_translation_error_mm": 0.45374538851339763,
+      "board_rotation_error_deg": 0.32578890513197156,
+      "joint_reprojection_rms_px": 0.4584339990944884
+    },
+    {
+      "image": "images/rgb_000021.png",
+      "pnp_rms_px": 0.19780313968658447,
+      "board_translation_error_mm": 0.9321996463964829,
+      "board_rotation_error_deg": 1.0195876739511276,
+      "joint_reprojection_rms_px": 0.43139841312534644
+    },
+    {
+      "image": "images/rgb_000022.png",
+      "pnp_rms_px": 0.26475846767425537,
+      "board_translation_error_mm": 0.8241488284339695,
+      "board_rotation_error_deg": 0.5881591485015146,
+      "joint_reprojection_rms_px": 0.5886821268428407
+    },
+    {
+      "image": "images/rgb_000023.png",
+      "pnp_rms_px": 0.19782769680023193,
+      "board_translation_error_mm": 0.5338226046971637,
+      "board_rotation_error_deg": 0.29230961254368953,
+      "joint_reprojection_rms_px": 0.7184581164540256
+    },
+    {
+      "image": "images/rgb_000024.png",
+      "pnp_rms_px": 0.2093910425901413,
+      "board_translation_error_mm": 0.926803910279442,
+      "board_rotation_error_deg": 0.1658249615640436,
+      "joint_reprojection_rms_px": 0.4765729835135486
+    },
+    {
+      "image": "images/rgb_000025.png",
+      "pnp_rms_px": 0.16775211691856384,
+      "board_translation_error_mm": 1.208533324373405,
+      "board_rotation_error_deg": 0.38230487449968953,
+      "joint_reprojection_rms_px": 0.3175974078061024
+    },
+    {
+      "image": "images/rgb_000026.png",
+      "pnp_rms_px": 0.23122578859329224,
+      "board_translation_error_mm": 1.045754506862218,
+      "board_rotation_error_deg": 0.23766742744174488,
+      "joint_reprojection_rms_px": 0.3234502702296498
+    }
+  ],
+  "skipped": {},
+  "refinement": {
+    "method": "joint_reprojection",
+    "loss": "soft_l1",
+    "loss_scale_px": 0.5,
+    "T_head_camera_initial": [
+      [
+        -0.009578500256468649,
+        0.0019328839725832637,
+        0.999952257006496,
+        0.09578366150556451
+      ],
+      [
+        -0.01041584434455952,
+        0.9999436876943822,
+        -0.002032640339490502,
+        -0.03101637453418708
+      ],
+      [
+        -0.9998998762473306,
+        -0.010434816706983758,
+        -0.00955782825044027,
+        0.03139899445192052
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "reprojection_rms_before_px": 1.6224214370405707,
+    "reprojection_rms_after_px": 0.6007456262962355
+  },
+  "intrinsics_source": "calibrated",
+  "intrinsics": {
+    "file": "F:\\CommonTool\\CameraCalibration\\data\\intrinsics.json",
+    "camera_matrix": [
+      [
+        890.6865198009594,
+        0.0,
+        647.0284522515377
+      ],
+      [
+        0.0,
+        890.3275472955648,
+        360.4332432902568
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "opencv",
+    "dist_coeffs": [
+      0.2017681793757981,
+      -0.6704246621487897,
+      -0.0008564415346954004,
+      -0.00036892793806530665,
+      0.6757018781115381
+    ]
+  }
+}

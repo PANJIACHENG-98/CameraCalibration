@@ -1,0 +1,186 @@
+{
+  "calibration": "color_intrinsics",
+  "image_size": [
+    1280,
+    720
+  ],
+  "camera_serial": "262422076146",
+  "board": {
+    "cols": 11,
+    "rows": 8,
+    "square_mm": 20.0
+  },
+  "camera_matrix": [
+    [
+      890.6865198009594,
+      0.0,
+      647.0284522515377
+    ],
+    [
+      0.0,
+      890.3275472955648,
+      360.4332432902568
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_model": "brown_conrady",
+  "dist_coeff_order": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "k3"
+  ],
+  "dist_coeffs": [
+    0.2017681793757981,
+    -0.6704246621487897,
+    -0.0008564415346954004,
+    -0.00036892793806530665,
+    0.6757018781115381
+  ],
+  "factory_intrinsics": {
+    "fx": 907.6376342773438,
+    "fy": 905.4719848632812,
+    "cx": 645.8331909179688,
+    "cy": 366.1849060058594,
+    "model": "distortion.inverse_brown_conrady",
+    "coeffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "image_size": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "format": "bgr8"
+  },
+  "factory_comparison": {
+    "delta_px": {
+      "fx": -16.951114476384305,
+      "fy": -15.144437567716409,
+      "cx": 1.1952613335689648,
+      "cy": -5.751662715602549
+    },
+    "focal_length_delta_percent": {
+      "fx": -1.8676081550850072,
+      "fy": -1.6725462323390483
+    },
+    "distortion_delta": null
+  },
+  "reprojection_rms_px": 0.3137870065666222,
+  "per_image": [
+    {
+      "image": "images/rgb_000001.png",
+      "reprojection_rms_px": 0.16678322851657867
+    },
+    {
+      "image": "images/rgb_000002.png",
+      "reprojection_rms_px": 0.19336314499378204
+    },
+    {
+      "image": "images/rgb_000003.png",
+      "reprojection_rms_px": 0.21929408609867096
+    },
+    {
+      "image": "images/rgb_000004.png",
+      "reprojection_rms_px": 0.3253876268863678
+    },
+    {
+      "image": "images/rgb_000005.png",
+      "reprojection_rms_px": 0.8374099135398865
+    },
+    {
+      "image": "images/rgb_000006.png",
+      "reprojection_rms_px": 0.44448670744895935
+    },
+    {
+      "image": "images/rgb_000007.png",
+      "reprojection_rms_px": 0.5432068705558777
+    },
+    {
+      "image": "images/rgb_000008.png",
+      "reprojection_rms_px": 0.4473133981227875
+    },
+    {
+      "image": "images/rgb_000009.png",
+      "reprojection_rms_px": 0.2543557286262512
+    },
+    {
+      "image": "images/rgb_000010.png",
+      "reprojection_rms_px": 0.2535259425640106
+    },
+    {
+      "image": "images/rgb_000011.png",
+      "reprojection_rms_px": 0.3779296278953552
+    },
+    {
+      "image": "images/rgb_000012.png",
+      "reprojection_rms_px": 0.32586947083473206
+    },
+    {
+      "image": "images/rgb_000013.png",
+      "reprojection_rms_px": 0.20493948459625244
+    },
+    {
+      "image": "images/rgb_000014.png",
+      "reprojection_rms_px": 0.227737158536911
+    },
+    {
+      "image": "images/rgb_000015.png",
+      "reprojection_rms_px": 0.24089954793453217
+    },
+    {
+      "image": "images/rgb_000016.png",
+      "reprojection_rms_px": 0.19097428023815155
+    },
+    {
+      "image": "images/rgb_000017.png",
+      "reprojection_rms_px": 0.1577538251876831
+    },
+    {
+      "image": "images/rgb_000018.png",
+      "reprojection_rms_px": 0.182301327586174
+    },
+    {
+      "image": "images/rgb_000019.png",
+      "reprojection_rms_px": 0.134177565574646
+    },
+    {
+      "image": "images/rgb_000020.png",
+      "reprojection_rms_px": 0.1748196929693222
+    },
+    {
+      "image": "images/rgb_000021.png",
+      "reprojection_rms_px": 0.19780313968658447
+    },
+    {
+      "image": "images/rgb_000022.png",
+      "reprojection_rms_px": 0.26475846767425537
+    },
+    {
+      "image": "images/rgb_000023.png",
+      "reprojection_rms_px": 0.19782769680023193
+    },
+    {
+      "image": "images/rgb_000024.png",
+      "reprojection_rms_px": 0.2093910425901413
+    },
+    {
+      "image": "images/rgb_000025.png",
+      "reprojection_rms_px": 0.16775211691856384
+    },
+    {
+      "image": "images/rgb_000026.png",
+      "reprojection_rms_px": 0.23122578859329224
+    }
+  ],
+  "skipped": {}
+}

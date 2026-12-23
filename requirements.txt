@@ -1,0 +1,4 @@
+numpy==1.26.4
+opencv-python==4.11.0.86
+pyrealsense2==2.55.1.6486
+scipy==1.13.1

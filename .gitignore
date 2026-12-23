@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors and Windows
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Keep raw captures, pose records and generated previews local.
+/data/*
+!/data/intrinsics.json
+!/data/hand_eye.json
+!/data/hand_eye_refined.json
+!/data/intrinsics_LYX.yaml
+!/data/hand_eye_LYX.yml
+
+*.log
+*.tmp
